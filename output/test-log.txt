@@ -1,0 +1,4 @@
+T01 Normal: no missing values | rows=160 flagged=0 | PASS
+T02 Missing watts | MISSING:watts value='' | PASS
+T03 Watts above limit | OUT_OF_RANGE:watts | PASS
+T04 Empty input file | input file has no records | PASS

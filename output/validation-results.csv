@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal: no missing values,rows=160 flagged=0,rows=160 flagged=0,PASS,output/T01.csv
+T02,Missing watts,MISSING:watts value='',MISSING:watts value='',PASS,output/T02.csv
+T03,Watts above limit,OUT_OF_RANGE:watts,OUT_OF_RANGE:watts,PASS,output/T03.csv
+T04,Empty input file,input file has no records,input file has no records,PASS,output/test-log.txt
